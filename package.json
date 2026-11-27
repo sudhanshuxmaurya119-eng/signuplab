@@ -1,0 +1,7 @@
+{
+  "name": "signuplab", "version": "1.0.0", "private": true, "type": "module",
+  "scripts": {"dev": "vite --host 127.0.0.1", "build": "vite build", "preview": "vite preview --host 127.0.0.1", "test": "node --test tests/*.test.js", "simulate": "node --env-file-if-exists=.env scripts/simulate.mjs"},
+  "dependencies": {"@flagsmith/flagsmith": "^12.4.0"},
+  "devDependencies": {"vite": "^7.0.0"},
+  "engines": {"node": ">=22"}
+}

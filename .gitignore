@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+artifacts/
+*.tar.gz
+*.log
+.sites-local/
