@@ -2,6 +2,8 @@
 
 A focused entry for Toggle Wars, Track 01: Test Something Real. SignupLab compares a six-field signup form with a three-field version using Flagsmith Experimentation.
 
+[Public source repository](https://github.com/sudhanshuxmaurya119-eng/signuplab) · [Captured experiment evidence](docs/EVIDENCE.md) · [Demo script](docs/DEMO-SCRIPT.md)
+
 **Hypothesis:** asking for company, role and development experience after initial signup, rather than upfront, increases signup completion.
 
 ## Current status

@@ -1,13 +1,13 @@
 # Submission checklist
 
 - [ ] All team members registered; team size 1–4.
-- [ ] Public GitHub repository created and source pushed.
-- [ ] README setup verified from a clean clone.
-- [ ] Flagsmith environment and warehouse connected.
-- [ ] Multivariate flag, keyed variation, occurrence metric and experiment created.
-- [ ] Live exposure and conversion ingestion verified in Flagsmith.
-- [ ] Simulation isolated and labelled; assumptions disclosed.
-- [ ] Actual Flagsmith results captured with limitations.
+- [x] Public GitHub repository created and source pushed.
+- [x] README setup verified from a clean clone.
+- [x] Flagsmith environment and warehouse connected.
+- [x] Multivariate flag, keyed variation, occurrence metric and experiment created.
+- [x] Live exposure and conversion ingestion verified in Flagsmith.
+- [x] Simulation isolated and labelled; assumptions disclosed.
+- [x] Actual Flagsmith results captured with limitations.
 - [ ] Working demo recorded, uploaded and accessible to judges.
 - [ ] Submission form completed with repo, README and demo links.
 - [ ] Confirmation checked before 29 November 2026, 8 PM IST.
@@ -18,12 +18,12 @@ SignupLab tests whether reducing required onboarding fields from six to three in
 
 ## Fill before submission
 
-- Public GitHub URL:
-- Live app URL:
+- Public GitHub URL: https://github.com/sudhanshuxmaurya119-eng/signuplab
+- Live app URL: https://signuplab-toggle-wars-sudhanshu.infinitebrioche8.chatgpt.site (public demo)
 - Demo video URL:
-- Flagsmith experiment evidence:
-- Data source, run size and assumptions:
-- Actual observed results and limitations:
-- Team members / contributions:
+- Flagsmith experiment evidence: `docs/EVIDENCE.md` and `src/evidence.json`; dashboard experiment 1135.
+- Data source, run size and assumptions: 500 synthetic visitors, seed 42; assumed conversion probabilities 36% control and 48% short.
+- Actual observed results and limitations: control 87/240 (36.3%), short 123/260 (47.3%); Flagsmith reported +30.5% lift and 98% win probability. Validates instrumentation only, not human behaviour. Captured snapshot predates subsequent QA events.
+- Team members / contributions: Solo submission, Sudhanshu Maurya. Built with AI coding assistance; review and explain the code before submission.
 
 Do not submit placeholders as evidence. This checklist is not an entry or confirmation.
