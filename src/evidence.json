@@ -1,0 +1,12 @@
+{
+  "source": "Flagsmith dashboard, experiment 1135",
+  "dataType": "synthetic",
+  "capturedAt": "2026-11-27T08:21:00Z",
+  "runId": "synthetic-1795767640123-42",
+  "seed": 42,
+  "assumptions": { "controlRate": 0.36, "shortRate": 0.48 },
+  "control": { "exposures": 240, "conversions": 87, "rate": 0.3625 },
+  "short": { "exposures": 260, "conversions": 123, "rate": 0.47307692307692306 },
+  "dashboard": { "relativeLiftPercent": 30.5, "shortWinProbabilityPercent": 98, "liftCredibleIntervalPercent": [2.9, 58.1] },
+  "limitations": "Frozen dashboard snapshot, not live polling. This isolated run uses assumed conversion rates and validates instrumentation only. Subsequent manual QA events are not included."
+}
