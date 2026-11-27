@@ -2,7 +2,7 @@
 
 A focused entry for Toggle Wars, Track 01: Test Something Real. SignupLab compares a six-field signup form with a three-field version using Flagsmith Experimentation.
 
-[Public source repository](https://github.com/sudhanshuxmaurya119-eng/signuplab) · [Captured experiment evidence](docs/EVIDENCE.md) · [Demo script](docs/DEMO-SCRIPT.md)
+[Demo video](https://youtu.be/zDbll0pEeRs) · [Live app](https://signuplab-toggle-wars-sudhanshu.infinitebrioche8.chatgpt.site) · [Public source repository](https://github.com/sudhanshuxmaurya119-eng/signuplab) · [Captured experiment evidence](docs/EVIDENCE.md) · [Demo script](docs/DEMO-SCRIPT.md)
 
 **Hypothesis:** asking for company, role and development experience after initial signup, rather than upfront, increases signup completion.
 
@@ -94,7 +94,7 @@ Vite bundles a vanilla JavaScript SPA. No backend or personal-data database is n
 
 ## Submission materials
 
-See `docs/DEMO-SCRIPT.md` and `docs/SUBMISSION.md`. Publish a public GitHub repository, provide the README and record a short working demo. The site alone is not a submitted hackathon entry.
+See `docs/DEMO-SCRIPT.md` and `docs/SUBMISSION.md`. Publish a public GitHub repository, provide the README and record a short working demo. The solo Track 01 entry was confirmed submitted on 27 November 2026 at 2:23 PM IST; see `docs/SUBMISSION.md`.
 
 ## References
 

@@ -35,6 +35,6 @@ Observed Flagsmith Bayesian output: short variant +30.5% relative lift; 98% chan
 - Earlier preview checks covered both form lengths, required-field validation, local count updates and labelled synthetic illustrations.
 - Six automated tests pass, including a mocked installed-SDK contract test verifying exposure/conversion identity consistency and absence of form-answer data in events.
 
-## Remaining submission work
+## Submission status
 
-Publish a public GitHub repository, record/upload the working demo and complete the hackathon submission form. No submission has been made by creating this document.
+The repository and live app are public. The revised narrated demo is unlisted at https://youtu.be/zDbll0pEeRs. WeMakeDevs confirmed the solo Track 01 submission on 27 November 2026 at 2:23 PM IST. See `docs/SUBMISSION.md` for the recorded confirmation.
